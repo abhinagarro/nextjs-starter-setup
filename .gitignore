@@ -1,0 +1,46 @@
+# dependencies
+node_modules
+
+# build
+dist
+
+# next
+.next
+out
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# env
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# mac
+.DS_Store
+
+# vscode
+.vscode
+
+# coverage
+coverage
+
+# typescript
+*.tsbuildinfo
+
+# generated package
+*.tgz
+
+# turbo
+.turbo
+
+# idea
+.idea
+
+# cache
+.cache

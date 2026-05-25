@@ -1,0 +1,32 @@
+@use '../styles/base/reset';
+@use '../styles/base/globals';
+@use '../styles/tokens/colors';
+@use '../styles/tokens/spacing';
+@use '../styles/tokens/typography';
+@use '../styles/tokens/radius';
+@use '../styles/tokens/shadows';
+@use '../styles/themes/light-theme';
+@use '../styles/themes/dark-theme';
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background: var(--color-background);
+  color: var(--color-text-primary);
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+body {
+  min-height: 100vh;
+}
