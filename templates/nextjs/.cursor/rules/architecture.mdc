@@ -1,0 +1,11 @@
+---
+description: Starter architecture standards
+alwaysApply: true
+---
+
+- Use shared-first architecture
+- Avoid feature-first folder structure
+- Follow Atomic Design
+- Use strict typing
+- Keep services separated from UI
+- Prefer reusable hooks/utilities

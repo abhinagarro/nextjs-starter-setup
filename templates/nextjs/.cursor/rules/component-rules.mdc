@@ -1,0 +1,12 @@
+---
+description: React component rules
+globs: ["components/**/*.tsx"]
+alwaysApply: true
+---
+
+- Use SCSS modules
+- Use typed props
+- Export from index.ts
+- Keep components reusable
+- Avoid business logic inside UI
+- Prefer composition over duplication

@@ -1,0 +1,10 @@
+---
+description: API and service layer rules
+globs: ["services/**/*.ts"]
+alwaysApply: true
+---
+
+- API calls only inside services/
+- Use typed request/response models
+- Avoid fetch calls in components
+- Centralize API configuration

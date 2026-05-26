@@ -1,5 +1,35 @@
-<!-- BEGIN:nextjs-agent-rules -->
-# This is NOT the Next.js you know
+# Repository Architecture
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
-<!-- END:nextjs-agent-rules -->
+## UI Layer
+
+components/
+shared/
+
+## Business Layer
+
+services/
+store/
+
+## Config Layer
+
+constants/
+
+## Utility Layer
+
+utils/
+hooks/
+
+## Styling
+
+styles/
+SCSS modules only
+
+---
+
+# Architecture Rules
+
+- Shared-first architecture
+- Strict naming conventions
+- Typed APIs
+- Reusable components
+- Atomic Design principles
