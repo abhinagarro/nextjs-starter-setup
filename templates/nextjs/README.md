@@ -11,6 +11,8 @@ Next.js starter template built using:
 * Strict Naming Conventions
 * Reusable Shared Architecture
 * ESLint + Prettier
+* Jest + React Testing Library
+* Playwright
 * Husky + Lefthook
 * Typed APIs
 * Enterprise Folder Structure
@@ -39,6 +41,8 @@ Next.js starter template built using:
 | TypeScript   | Type Safety        |
 | SCSS Modules | Styling            |
 | ESLint       | Linting            |
+| Jest         | Unit Testing       |
+| Playwright   | E2E Testing        |
 | Prettier     | Formatting         |
 | Husky        | Git Hooks          |
 | Lefthook     | Fast Git Hooks     |
@@ -242,6 +246,8 @@ npm run start
 | npm run build      | Production build |
 | npm run start      | Start production |
 | npm run lint       | Run ESLint       |
+| npm run test       | Run Jest tests   |
+| npm run test:e2e   | Run Playwright   |
 | npm run format     | Run Prettier     |
 | npm run type-check | Run TypeScript   |
 
